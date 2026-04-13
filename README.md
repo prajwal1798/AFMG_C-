@@ -1,2 +1,2 @@
-# AFMG_C-
+# AFMG_Cpp
 Advancing Front Mesh Generator (Swansea University) - Modern C++ 
